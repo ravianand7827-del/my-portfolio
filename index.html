@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ravi Anand | Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">RA<span>.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="blob blob1"></div>
+      <div class="blob blob2"></div>
+      <div class="blob blob3"></div>
+      <div class="particles" id="particles"></div>
+    </div>
+    <div class="hero-content reveal">
+      <p class="hero-greeting">👋 Hello, World!</p>
+      <h1 class="hero-title">Hi, I'm <span>Ravi Anand</span></h1>
+      <h2 class="hero-subtitle">Civil Engineer <span class="divider">|</span> Aspiring Data Analyst</h2>
+      <p class="hero-tagline">Transforming raw data into meaningful insights.<br/>Building bridges between engineering and technology.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View Projects <i class="fas fa-arrow-right"></i></a>
+        <a href="#contact" class="btn btn-outline">Contact Me <i class="fas fa-envelope"></i></a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span>4+</span><p>Projects</p></div>
+        <div class="stat"><span>3+</span><p>Skills</p></div>
+        <div class="stat"><span>1+</span><p>Years Exp.</p></div>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="avatar-ring">
+        <div class="avatar-inner">
+          <i class="fas fa-user-tie"></i>
+        </div>
+        <div class="orbit orbit1"><div class="orbit-dot"><i class="fab fa-python"></i></div></div>
+        <div class="orbit orbit2"><div class="orbit-dot"><i class="fas fa-database"></i></div></div>
+        <div class="orbit orbit3"><div class="orbit-dot"><i class="fas fa-chart-bar"></i></div></div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-down"><i class="fas fa-chevron-down"></i></a>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Get To Know Me</p>
+        <h2 class="section-title">About <span>Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-image reveal">
+          <div class="image-frame">
+            <img src="assets/profile.jpg.jpeg" alt="Ravi Anand" class="profile-img"/>
+            <div class="image-badge"><i class="fas fa-briefcase"></i> Available for Work</div>
+          </div>
+        </div>
+        <div class="about-content reveal">
+          <h3>Civil Engineer turning <span>Data Enthusiast</span></h3>
+          <p>I'm Ravi Anand, a B.Tech graduate in Civil Engineering with a strong passion for data analysis and technology. Currently working in a professional environment, I'm on a journey to bridge the gap between engineering problem-solving and data-driven decision making.</p>
+          <p>My engineering background has given me a strong analytical mindset, which I now apply to data analysis using SQL, Python, and Excel. I believe data is the new infrastructure — and I'm here to build with it.</p>
+          <div class="about-info">
+            <div class="info-item"><i class="fas fa-graduation-cap"></i><div><span>Education</span><p>B.Tech — Civil Engineering</p></div></div>
+            <div class="info-item"><i class="fas fa-briefcase"></i><div><span>Status</span><p>Currently Employed</p></div></div>
+            <div class="info-item"><i class="fas fa-map-marker-alt"></i><div><span>Location</span><p>India</p></div></div>
+            <div class="info-item"><i class="fas fa-heart"></i><div><span>Interests</span><p>Data, SQL, Python, Tech</p></div></div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Let's Connect <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">What I Know</p>
+        <h2 class="section-title">My <span>Skills</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card reveal" data-delay="0">
+          <div class="skill-icon"><i class="fas fa-database"></i></div>
+          <h3>SQL</h3>
+          <p>Writing complex queries, joins, subqueries, and database management.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          <span class="skill-percent">85%</span>
+        </div>
+        <div class="skill-card reveal" data-delay="100">
+          <div class="skill-icon"><i class="fab fa-python"></i></div>
+          <h3>Python</h3>
+          <p>Data manipulation with Pandas, NumPy, and scripting automation.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          <span class="skill-percent">75%</span>
+        </div>
+        <div class="skill-card reveal" data-delay="200">
+          <div class="skill-icon"><i class="fas fa-chart-line"></i></div>
+          <h3>Data Analysis</h3>
+          <p>Extracting insights from datasets, trend analysis, and visualization.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          <span class="skill-percent">80%</span>
+        </div>
+        <div class="skill-card reveal" data-delay="300">
+          <div class="skill-icon"><i class="fas fa-file-excel"></i></div>
+          <h3>Microsoft Excel</h3>
+          <p>Advanced formulas, pivot tables, charts, and data dashboards.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          <span class="skill-percent">90%</span>
+        </div>
+        <div class="skill-card reveal" data-delay="400">
+          <div class="skill-icon"><i class="fas fa-server"></i></div>
+          <h3>Database Management</h3>
+          <p>Designing schemas, normalization, and managing relational databases.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+          <span class="skill-percent">78%</span>
+        </div>
+        <div class="skill-card reveal" data-delay="500">
+          <div class="skill-icon"><i class="fas fa-brain"></i></div>
+          <h3>Problem Solving</h3>
+          <p>Analytical thinking, logical reasoning, and engineering approach.</p>
+          <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          <span class="skill-percent">88%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">What I've Built</p>
+        <h2 class="section-title">My <span>Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card reveal" data-delay="0">
+          <div class="project-icon"><i class="fas fa-book"></i></div>
+          <div class="project-tag">SQL Project</div>
+          <h3>Library Management System</h3>
+          <p>A complete database system to manage books, members, and transactions. Includes stored procedures, triggers, and complex queries.</p>
+          <div class="project-tech">
+            <span>SQL</span><span>MySQL</span><span>Database Design</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="btn-sm"><i class="fab fa-github"></i> GitHub</a>
+            <a href="#" class="btn-sm btn-demo"><i class="fas fa-external-link-alt"></i> Demo</a>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-delay="100">
+          <div class="project-icon"><i class="fas fa-hospital"></i></div>
+          <div class="project-tag">Database Project</div>
+          <h3>Hospital Management Database</h3>
+          <p>Relational database for managing patients, doctors, appointments, and billing. Optimized with indexes and views for fast queries.</p>
+          <div class="project-tech">
+            <span>SQL</span><span>PostgreSQL</span><span>ERD Design</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="btn-sm"><i class="fab fa-github"></i> GitHub</a>
+            <a href="#" class="btn-sm btn-demo"><i class="fas fa-external-link-alt"></i> Demo</a>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-delay="200">
+          <div class="project-icon"><i class="fas fa-chart-bar"></i></div>
+          <div class="project-tag">Python Project</div>
+          <h3>Data Analysis Dashboard</h3>
+          <p>Interactive data analysis project using Python and Pandas to explore, clean, and visualize datasets with meaningful insights.</p>
+          <div class="project-tech">
+            <span>Python</span><span>Pandas</span><span>Matplotlib</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="btn-sm"><i class="fab fa-github"></i> GitHub</a>
+            <a href="#" class="btn-sm btn-demo"><i class="fas fa-external-link-alt"></i> Demo</a>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-delay="300">
+          <div class="project-icon"><i class="fas fa-search"></i></div>
+          <div class="project-tag">SQL Project</div>
+          <h3>SQL Data Query Projects</h3>
+          <p>Collection of advanced SQL queries solving real-world business problems — sales analysis, customer segmentation, and reporting.</p>
+          <div class="project-tech">
+            <span>SQL</span><span>Joins</span><span>Aggregations</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="btn-sm"><i class="fab fa-github"></i> GitHub</a>
+            <a href="#" class="btn-sm btn-demo"><i class="fas fa-external-link-alt"></i> Demo</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">My Journey</p>
+        <h2 class="section-title">Work <span>Experience</span></h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"><i class="fas fa-briefcase"></i></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <h3>Professional Role</h3>
+              <span class="timeline-company"><i class="fas fa-building"></i> Current Company</span>
+              <span class="timeline-date"><i class="fas fa-calendar"></i> 2023 — Present</span>
+            </div>
+            <p>Working in a professional environment applying engineering knowledge and analytical skills to solve real-world problems. Collaborating with teams and contributing to organizational goals.</p>
+            <ul class="timeline-list">
+              <li><i class="fas fa-check"></i> Analyzing project data and generating reports</li>
+              <li><i class="fas fa-check"></i> Using Excel for data tracking and visualization</li>
+              <li><i class="fas fa-check"></i> Coordinating with cross-functional teams</li>
+              <li><i class="fas fa-check"></i> Applying problem-solving skills to daily challenges</li>
+            </ul>
+            <div class="timeline-tags"><span>Excel</span><span>Data Reporting</span><span>Team Collaboration</span></div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"><i class="fas fa-graduation-cap"></i></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <h3>B.Tech — Civil Engineering</h3>
+              <span class="timeline-company"><i class="fas fa-university"></i> University</span>
+              <span class="timeline-date"><i class="fas fa-calendar"></i> 023</span>
+            </div>
+            <p>Completed Bachelor of Technology in Civil Engineering with a strong foundation in analytical thinking, structural analysis, and project management.</p>
+            <ul class="timeline-list">
+              <li><i class="fas fa-check"></i> Structural analysis and design</li>
+              <li><i class="fas fa-check"></i> Project planning and management</li>
+              <li><i class="fas fa-check"></i> Technical report writing</li>
+              <li><i class="fas fa-check"></i> Engineering mathematics and statistics</li>
+            </ul>
+            <div class="timeline-tags"><span>Civil Engineering</span><span>Analysis</span><span>Mathematics</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Get In Touch</p>
+        <h2 class="section-title">Contact <span>Me</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <h3>Let's work together</h3>
+          <p>I'm open to opportunities in data analysis, SQL development, and tech roles. Feel free to reach out!</p>
+          <div class="contact-cards">
+            <a href="mailto:ravianand@email.com" class="contact-card">
+              <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+              <div><span>Email</span><p>ravianand@email.com</p></div>
+            </a>
+            <a href="#" class="contact-card">
+              <div class="contact-card-icon"><i class="fab fa-linkedin"></i></div>
+              <div><span>LinkedIn</span><p>linkedin.com/in/ravianand</p></div>
+            </a>
+            <a href="#" class="contact-card">
+              <div class="contact-card-icon"><i class="fab fa-github"></i></div>
+              <div><span>GitHub</span><p>github.com/ravianand</p></div>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <input type="text" placeholder="Your Name" required/>
+              <i class="fas fa-user"></i>
+            </div>
+            <div class="form-group">
+              <input type="email" placeholder="Your Email" required/>
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="form-group">
+              <input type="text" placeholder="Subject"/>
+              <i class="fas fa-tag"></i>
+            </div>
+            <div class="form-group">
+              <textarea placeholder="Your Message" rows="5" required></textarea>
+              <i class="fas fa-comment"></i>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message <i class="fas fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">RA<span>.</span></div>
+        <p>Designed & Built by <span>Ravi Anand</span></p>
+        <div class="footer-socials">
+          <a href="#"><i class="fab fa-github"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <p class="footer-copy">© 2024 Ravi Anand. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="scroll-top" id="scrollTop"><i class="fas fa-arrow-up"></i></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
