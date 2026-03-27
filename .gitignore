@@ -1,0 +1,6 @@
+echo Location_Based_App.py > .gitignore
+echo ParkingManagement_System.py >> .gitignore
+echo resume.py >> .gitignore
+echo Sales_Forecasting_System.py >> .gitignore
+echo Student_Result_Analyzer.py >> .gitignore
+echo resume_output.html >> .gitignore
